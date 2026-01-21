@@ -3,3 +3,9 @@ pico_lib
 build
 .vscode
 pico_sdk_import.cmake
+*.zip
+kicad-backups
+gbr
+*.stl
+*.step
+.DS_Store

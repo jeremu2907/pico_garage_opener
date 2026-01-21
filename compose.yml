@@ -1,10 +1,10 @@
 services:
   pico_sdk:
     platform: linux/arm64
-    image: ghcr.io/jeremu2907/pico_shared:latest
+    image: ghcr.io/jeremu2907/pico_shared:v1.2.0
     network_mode: host
     volumes:
-      - ./main.cpp/:/root/app/main.cpp:ro
+      - ./main.cpp:/root/app/main.cpp:ro
       - ./build:/root/app/build
       - ./CMakeLists.txt:/root/app/CMakeLists.txt
       - ./pico_lib:/root/app/pico_lib
