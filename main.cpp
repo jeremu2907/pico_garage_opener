@@ -28,13 +28,13 @@ int main()
 
     Gpio::Input rx(27);
     gpio_pull_down(rx.gpio());
-    Gpio::Output tx(26);
+    Gpio::Output tx(6);
     Gpio::Output ledGreen(21);
-    Gpio::Output ledYellow(19);
+    Gpio::Output ledYellow(18);
 
     Wifi::ApScan scanner(SSID);
 
-    Pwm::Servo servo(0, 90, 1000, 2000, 28, 20000);
+    Pwm::Servo servo(0, 90, 1000, 2000, 10, 20000);
 
     tx.setLow();
 
@@ -121,8 +121,8 @@ int main()
 
 void toggleServo(Pwm::Servo &servo)
 {
-    servo.setAngle(45);
-    sleep_ms(200);
+    servo.setAngle(60);
+    sleep_ms(300);
     servo.setAngle(0);
 }
 
